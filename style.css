@@ -1,0 +1,23 @@
+*{box-sizing:border-box}
+:root{font-family:system-ui,sans-serif;color:#222638;background:#f2f2ff;--ink:#222638;--accent:#4554bb}
+body{margin:0;min-height:100vh;min-height:100svh;display:grid;place-items:center;padding:22px;background:radial-gradient(circle at 10% 10%,#ffdbcb 0%,transparent 37%),radial-gradient(circle at 91% 95%,#dac8ff 0%,transparent 45%),#f4f5ff}
+.shell{width:min(100%,480px);text-align:center}
+.eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:.72rem;font-weight:740;color:#535788;margin:0 0 8px}
+h1{font-weight:800;letter-spacing:-.06em;font-size:clamp(2.4rem,7vw,4.3rem);line-height:1;margin:0}
+.subtitle{color:#575b70;margin:12px 0 22px}
+.card{background:#fff;box-shadow:0 16px 50px #3a464e15;border:1px solid #e2e3ed;border-radius:24px;padding:clamp(16px,5vw,27px)}
+.status-row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:1px 0 15px;text-align:left}
+#status{font-weight:750;margin:3px 0}.badge{font-size:.72rem;color:#464b91;background:#eceeff;padding:6px 9px;border-radius:100px;white-space:nowrap}
+.game{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.cell{aspect-ratio:1;width:100%;font-family:inherit;border:2px solid #e2e5f1;border-radius:14px;background:#f7f8ff;font-size:clamp(2rem,12vw,3.9rem);font-weight:800;color:#3749bb;cursor:pointer;display:grid;place-items:center;transition:background .12s,border-color .12s}
+.cell:not([aria-disabled=true]):hover{background:#e8edff;border-color:#aeb8ef}
+.cell[data-mark=O]{color:#b44368}.cell[data-win=true]{background:#d9f5e9;border-color:#428062}
+.cell[aria-disabled=true]{cursor:default}
+.cell:focus-visible,button:focus-visible{outline:3px solid #4554bb;outline-offset:3px}
+.actions{display:flex;gap:10px;justify-content:center;margin:20px 0 0;flex-wrap:wrap}
+.actions button{font:inherit;font-weight:650;border-radius:9px;padding:10px 14px;background:white;color:#414a9a;border:1px solid #bfc7ec;cursor:pointer}
+.actions #new-game{background:#414a9a;color:white}
+[hidden]{display:none!important}
+.hint{font-size:.8rem;color:#62677a;line-height:1.5;margin-bottom:0}
+footer{font-size:.78rem;color:#6b6d80;margin-top:22px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
